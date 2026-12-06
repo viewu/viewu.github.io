@@ -2,7 +2,7 @@
 
 This file preserves the working state for the personal blog in `D:\viewu_blog`.
 
-Last updated: 2026-11-05, Asia/Taipei
+Last updated: 2026-12-06, Asia/Taipei
 
 ## Current Objective
 
@@ -121,10 +121,18 @@ Recent image-backed articles use site-absolute paths under their respective `/im
 
 ## Maintenance Log
 
-### 2026-11-05 - Photography section approved for deployment
+### 2026-12-06 - Publish November English reflection in Growth
+
+- Imported source/_posts/november-the-things-that-need-no-destination.md from the supplied Markdown under 成长 using the source file modification time (Asia/Taipei). Added the existing SelfGrowth and EnglishDiary tags.
+- Preserved the article wording, opening artwork placement and visible Claude Lorrain credit. Converted a blog copy of the artwork to 900 × 680 WebP (quality 82, 66,382 bytes) and rewrote the local image URL. Original source files were retained.
+- npm run check passed. Verified generated article, visible artwork credit, artwork file, Growth listing, homepage, Atom and sitemap. Generated site: 69,201,023 bytes, within the existing 66 MiB limit. November deployment pending.
+
+### 2026-11-05 - Photography section published
 
 - Replaced the single-image browser experience with an in-page photo viewer. It opens on the selected image, uses the gallery order for previous/next, stops at the ends, and supports arrow keys, Escape, close button and focus return. The gallery stays photo-only. Native image links remain available without JavaScript.
 - Verified entry via PJAX, both desktop and mobile buttons, keyboard operation, boundaries and native fallback in Windows Chrome. Swipe was omitted after inconsistent combined touch simulation. The user approved the final local preview and authorized deployment on 2026-11-05; publish through the protected-main PR workflow.
+- Published via PR #43 (`https://github.com/viewu/viewu.github.io/pull/43`), production merge `14ae754965aaf629766c0f70ca4ff6faf96e1ac0`; local `main` was fast-forwarded. Pages build and deployment succeeded (`https://github.com/viewu/viewu.github.io/actions/runs/42015940785`), publishing mode `workflow`.
+- Live `https://viewu.github.io/photography/` passed desktop and mobile-width browser checks for opening photos, adjacent navigation, keyboard, boundaries, focus return and fallback. Nine photos and the banner matched the local web copies byte-for-byte. Homepage, About, Photography and sitemap returned HTTP 200. Evidence: `.cache/photography-review/production-results.json` and `production-viewer-*.png`. This deployment record is local documentation.
 
 ### 2026-11-05 - Photo-only gallery and folder import
 
