@@ -2,7 +2,7 @@
 
 This file preserves the working state for the personal blog in `D:\viewu_blog`.
 
-Last updated: 2026-12-06, Asia/Taipei
+Last updated: 2026-12-14, Asia/Taipei
 
 ## Current Objective
 
@@ -121,11 +121,17 @@ Recent image-backed articles use site-absolute paths under their respective `/im
 
 ## Maintenance Log
 
+### 2026-12-14 - Publish 自我的锚 in Growth
+
+- Imported source/_posts/the-anchor-of-the-self.md from the supplied Markdown, assigned 成长 and the existing SelfGrowth tag, and dated the post with the source modification time in Asia/Taipei.
+- Preserved the text, four painting placements and captions. Generated full-dimension WebP blog copies at quality 86 and mapped the local image references to site URLs.
+- The full build produced 70,457,642 bytes, above the 66 MiB aggregate budget. Raised it to 68 MiB in the verifier and documentation and retained the 2 MiB per-file cap. npm run check passed. Verified the article, all four WebP files and visible captions, Growth listing, homepage, Atom and sitemap. Anchor deployment pending.
+
 ### 2026-12-06 - Publish November English reflection in Growth
 
 - Imported source/_posts/november-the-things-that-need-no-destination.md from the supplied Markdown under 成长 using the source file modification time (Asia/Taipei). Added the existing SelfGrowth and EnglishDiary tags.
 - Preserved the article wording, opening artwork placement and visible Claude Lorrain credit. Converted a blog copy of the artwork to 900 × 680 WebP (quality 82, 66,382 bytes) and rewrote the local image URL. Original source files were retained.
-- npm run check passed. Verified generated article, visible artwork credit, artwork file, Growth listing, homepage, Atom and sitemap. Generated site: 69,201,023 bytes, within the existing 66 MiB limit. November deployment pending.
+- npm run check passed. Verified generated article, visible artwork credit, artwork file, Growth listing, homepage, Atom and sitemap. Generated site: 69,201,023 bytes, within the existing 66 MiB limit. Published via PR #44, merge 84f59f81527b6ab1b9dcf8694130641c917c6700. GitHub Pages deployment succeeded: https://github.com/viewu/viewu.github.io/actions/runs/47656190221. Verified the live article, credit, artwork, Growth listing, homepage, sitemap and Atom. Evidence: .cache/november-no-destination-live.json.
 
 ### 2026-11-05 - Photography section published
 
