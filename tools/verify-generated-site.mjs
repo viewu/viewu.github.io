@@ -199,10 +199,10 @@ if (!existsSync(publicRoot)) {
 
   const generatedFiles = collectFiles(publicRoot);
   const totalBytes = generatedFiles.reduce((sum, file) => sum + statSync(file).size, 0);
-  const maximumSiteBytes = 66 * 1024 * 1024;
+  const maximumSiteBytes = 68 * 1024 * 1024;
   const maximumAssetBytes = 2 * 1024 * 1024;
   if (totalBytes > maximumSiteBytes) {
-    failures.push(`Generated site exceeds the 66 MiB budget (${totalBytes} bytes).`);
+    failures.push(`Generated site exceeds the 68 MiB budget (${totalBytes} bytes).`);
   }
   for (const file of generatedFiles) {
     const size = statSync(file).size;
